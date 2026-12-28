@@ -10,6 +10,19 @@ I turn official records and messy business files into answers you can act on: a 
 
 ![What the tools read, what they check and what they return](./map.png)
 
+## New: free PDF tools for people with disabilities
+
+They run in the browser and your PDF is not uploaded. First versions: if you need one of them, tell me what breaks.
+
+| Tool | What it does |
+|---|---|
+| [Daqqa](https://ahmedabousoliman8-eng.github.io/data-tools/daqqa/) | Read, fill in and sign a PDF by vibration, for people who can neither see nor hear |
+| [Ghamza](https://ahmedabousoliman8-eng.github.io/data-tools/ghamza/) | Sign a PDF with a blink, the head, the eyes or one button |
+| [Sobaak](https://ahmedabousoliman8-eng.github.io/data-tools/sobaak/) | Move a finger over a printed page and hear the words |
+| [Shahid](https://ahmedabousoliman8-eng.github.io/data-tools/shahid/) | Get a receipt of what you understood before you sign |
+| [Eidak](https://ahmedabousoliman8-eng.github.io/data-tools/eidak/) | Fill in a PDF form by voice |
+| [Sallehha](https://ahmedabousoliman8-eng.github.io/data-tools/sallehha/) | Make a PDF readable for screen readers |
+
 ## The hard parts
 
 **The carrier number is real. The caller may not be.**
